@@ -1,0 +1,37 @@
+# Elixir/OTP
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+*.beam
+/tmp/
+
+# Mix
+*.o
+*.plt
+erl_crash.dump
+*.ez
+*.beam
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large PDFs (keep under 10MB)
+# papers/arxiv/brown2020gpt3.pdf
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,590 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+<head>
+<title>Not found - PhilPapers</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta http-equiv="content-language" content="en">
+<link rel="canonical" href="https://philpapers.org/archive/SEAMBA.pdf">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.11/dist/katex.min.css" integrity="sha384-Um5gpz1odJg5Z4HAmzPtgZKdTBHZdw8S29IecapCSB31ligYPhHQZMIlWLYQGVoc" crossorigin="anonymous">
+
+
+<!--
+require.js breaks if katex.js is loaded after. require.js is used only on the login page, for the philwidget.
+https://requirejs.org/docs/errors.html#mismatch
+-->
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.13.11/dist/katex.min.js" integrity="sha384-YNHdsYkH6gMx9y3mRkmcJ2mFUjTd0qNQQvY9VYZgQd7DcN7env35GzlmFaZ23JGp" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.13.11/dist/contrib/auto-render.min.js" integrity="sha384-vZTG03m+2yp6N6BNi5iM4rW4oIwk5DfcNdFfxkk9ZWpDriOkXX8voJBFrAO7MpVl" crossorigin="anonymous" onload="renderMathInElement(document.body, { displayMode: false});"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- BOOTSTRAP -->
+<link rel='stylesheet' type="text/css" href="/assets/raw/vendor/css/bootstrap.min.css"> 
+<link rel='stylesheet' type="text/css" href="/assets/raw/vendor/css/bootstrap-tour.min.css"> 
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css" integrity="sha384-lKuwvrZot6UHsBSfcMvOkWwlCMgc0TaWr+30HWe3a4ltaBwTZhyTEggF5tJv8tbt" crossorigin="anonymous">
+
+<link rel='stylesheet' type="text/css" href="/assets/raw/vendor/css/bulma.css"> 
+
+  <meta property="og:title" content="Not found - PhilPapers" />
+
+
+  <meta property="fb:app_id" content="315507632137867" />
+
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://philpapers.org/assets/raw/philpeople250.png" />
+
+<meta property="og:url" content="https://philpapers.org/archive/SEAMBA.pdf"/>
+
+
+<link rel="icon" type="image/gif" href="/assets/raw/icons/favicon-ppl.gif?">
+<link rel="stylesheet" type="text/css" href="/dynamic-assets/philpapers/style.801c7b778e071704dd2c8f4408b3f54f.css">
+
+<!--<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/prototype/1.7.0.0/prototype.js"></script>-->
+<script type='text/javascript' src='/dynamic-assets/philpapers/xpapers.ed11474eb20974c93e738882b119ebfd.js'></script>
+
+<link rel="image_src" href="https://philpapers.org/philpapers/raw/logo.jpg" / >
+
+</head>
+
+<script type="text/javascript">
+var pageDesc="Not found";
+var BASE_URL="/";
+var SERVER="";
+</script>
+<!--
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/swfobject/2.2/swfobject.js"></script>
+-->
+<script type="text/javascript" src="https://widgets.philpapers.org//init.js" async defer></script>
+<!-- YUI -->
+<script type="text/javascript" src="/dynamic-assets/philpapers/yui.min.js"></script>
+
+<script type="text/javascript" src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script type="text/javascript">
+  var $j = jQuery.noConflict();
+</script>
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-3-typeahead/4.0.2/bootstrap3-typeahead.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+<script type="text/javascript">$j(document).ready(prototypeBootstrapCompatibility());</script>
+
+<!--[if gte IE 9]><!-->
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-tour/0.12.0/js/bootstrap-tour-standalone.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.11"></script>
+<!--<![endif]-->
+<script type="text/javascript">$j(document).ready(ppTour.initialize());</script>
+
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/assets/raw/vendor/js/respond.min.js"></script>
+<![endif]-->  
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-6029851-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-6029851-1');
+</script>
+
+<body class='yui-skin-sam' id='mainBody'>
+
+
+
+<div id='all' class='ppskin clearfix'>
+
+<a class="skip-link" href="#contentContainer">Skip to main content</a>
+
+<div id="banner" class="navbar navbar-fixed-top">
+
+    <div class="no-padding-md container">
+
+        <div id='headlinks'>
+
+            <span>
+            <a href="https://auth.philpapers.org/login?service=https://philpapers.org/cas.pl&gateway=1"><span class="fa fa-sign-in">&nbsp;</span>Sign in</a> | <a href="/login?action=registration">Create an account</a>
+            </span>
+          </span>
+
+        </div>
+        <div class="philx desktop">
+  <div class="top_banner--links">
+    <a href="https://philpapers.org"><span class="philxbtn philxbtnsel">PhilPapers</span></a>
+    <a href="https://philpeople.org"><span class="philxbtn">PhilPeople</span></a>
+    <a href="https://philarchive.org"><span class="philxbtn">PhilArchive</span></a>
+    <a href="https://philevents.org"><span class="philxbtn">PhilEvents</span></a>
+    <a href="https://philjobs.org"><span class="philxbtn">PhilJobs</span></a>
+  </div>
+</div>
+
+
+    </div>
+
+</div>
+
+    <div id='head' class="navbar navbar-default navbar-fixed-top panel panel-default">
+        <div class="no-padding-md container">
+
+            <div class="navbar-header">
+
+                <div id="logo" class='nav-left'>
+                    <a class="navbar-brand" title="PhilPapers home" rel="home" href="https://philpapers.org">
+                        <img alt="PhilPapers home" src="/assets/raw/pp_logo.svg">
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="visible-xs visible-sm">
+
+                <div class="navbar-form navbar-right btn-group" style="margin-left: -25px !important; margin-right: 5px !important; z-index: 6;">
+                    <button type="button" class="navbar-toggle collapsed nav-right" data-toggle="collapse" data-target="#main-nav" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+                        <i class='fa fa-bars' aria-hidden="true"></i>
+                    </button>
+
+                    <button id="profile-dropdown-button" type="button" class="navbar-toggle collapsed nav-right" data-toggle="collapse" data-target="#profile-dropdown" aria-expanded="false" aria-controls="profile-dropdown" aria-label="Toggle profile menu">
+                        <i style='font-size:16px' class='glyphicon glyphicon-user' aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <form class="navbar-form-alt" onsubmit="if ($j(this).find('input').val().length < 3) { alert('You must specify a search query of three or more characters')} else {window.location='/s/'+encodeURIComponent($j(this).find('input').val());} return false;" method=GET action="/autosense.pl" onSubmit="">
+
+<div class="input-group topSearch-container">
+
+<input id="topSearch" autocomplete='off' class="topSearch form-control input-lg" type="text" name="searchStr" aria-label="Search PhilPapers" style="color:black" onfocus="if (this.value == 'search for..') {this.value = '';this.style.color='black'}" value="" placeholder="Search PhilPapers">
+
+<span class="input-group-btn search-help">
+
+    <div class='dropdown topSearch-dropdown'>
+        <a href='#' class="topSearch-dropdown-btn dropdown-toggle" role="button" aria-label="Search help options" title="Search help options" aria-haspopup="true" aria-expanded="true" data-toggle="dropdown"><i class="fa fa-sort-desc dropdown-toggle" aria-hidden="true"></i>
+        </a> 
+
+        <ul class="dropdown-menu dropdown-menu-right">
+            <li><a href="/help/search.html">Syntax</a></li>
+            <li><a href="/advanced.html">Advanced Search</a></li>
+        </ul>
+    </div>
+</span>
+
+</div>
+
+</form>
+
+            </div>
+
+            <div id="main-nav" class="navbar-collapse collapse">
+                <div class="navbar-form navbar-right btn-group primary-links">
+                    <script type="text/javascript">
+    $j(document).ready(function() {
+        initializeToggles();
+    });
+</script>
+
+<ul class="navbar-nav nav">
+    <li class="dropdown with-submenu" id='nav-new'>
+        <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">New</a>
+		<ul class="dropdown-menu">
+			<li class="first-item"><a href="/recent">All new items</a></li>
+			<li><a href="/recent?preset=books">Books</a></li>
+			<li><a href="/recent?preset=journals">Journal articles</a></li>
+			<li><a href="/recent?preset=web">Manuscripts</a></li>
+        </ul>
+    </li>
+
+    <li class="dropdown with-submenu" id="nav-browse">
+        <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Topics</a>
+		<ul class="dropdown-menu">
+            <li><a href="/browse/all">All Categories</a></li>
+<li class=' dropdown-submenu' id='nav-10'><a href='#nav-10' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Metaphysics and Epistemology</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/metaphysics-and-epistemology'>Metaphysics and Epistemology</a></li><li><a href='/browse/epistemology'>Epistemology</a></li>
+<li><a href='/browse/metaphilosophy'>Metaphilosophy</a></li>
+<li><a href='/browse/metaphysics'>Metaphysics</a></li>
+<li><a href='/browse/philosophy-of-action'>Philosophy of Action</a></li>
+<li><a href='/browse/philosophy-of-language'>Philosophy of Language</a></li>
+<li><a href='/browse/philosophy-of-mind'>Philosophy of Mind</a></li>
+<li><a href='/browse/philosophy-of-religion'>Philosophy of Religion</a></li>
+<li><a href='/browse/me-misc'>M&E, Misc</a></li>
+</ul>
+<li class=' dropdown-submenu' id='nav-24'><a href='#nav-24' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Value Theory</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/value-theory'>Value Theory</a></li><li><a href='/browse/aesthetics'>Aesthetics</a></li>
+<li><a href='/browse/applied-ethics'>Applied Ethics</a></li>
+<li><a href='/browse/meta-ethics'>Meta-Ethics</a></li>
+<li><a href='/browse/normative-ethics'>Normative Ethics</a></li>
+<li><a href='/browse/philosophy-of-gender-race-and-sexuality'>Philosophy of Gender, Race, and Sexuality</a></li>
+<li><a href='/browse/philosophy-of-law'>Philosophy of Law</a></li>
+<li><a href='/browse/social-and-political-philosophy'>Social and Political Philosophy</a></li>
+<li><a href='/browse/value-theory-miscellaneous'>Value Theory, Miscellaneous</a></li>
+</ul>
+<li class=' dropdown-submenu' id='nav-36'><a href='#nav-36' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Science, Logic, and Mathematics</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/science-logic-and-mathematics'>Science, Logic, and Mathematics</a></li><li><a href='/browse/logic-and-philosophy-of-logic'>Logic and Philosophy of Logic</a></li>
+<li><a href='/browse/philosophy-of-biology'>Philosophy of Biology</a></li>
+<li><a href='/browse/philosophy-of-cognitive-science'>Philosophy of Cognitive Science</a></li>
+<li><a href='/browse/philosophy-of-computing-and-information'>Philosophy of Computing and Information</a></li>
+<li><a href='/browse/philosophy-of-mathematics'>Philosophy of Mathematics</a></li>
+<li><a href='/browse/philosophy-of-physical-science'>Philosophy of Physical Science</a></li>
+<li><a href='/browse/philosophy-of-social-science'>Philosophy of Social Science</a></li>
+<li><a href='/browse/philosophy-of-probability'>Philosophy of Probability</a></li>
+<li><a href='/browse/general-philosophy-of-science'>General Philosophy of Science</a></li>
+<li><a href='/browse/philosophy-of-science-misc'>Philosophy of Science, Misc</a></li>
+</ul>
+<li class=' dropdown-submenu' id='nav-51'><a href='#nav-51' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>History of Western Philosophy</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/history-of-western-philosophy'>History of Western Philosophy</a></li><li><a href='/browse/ancient-greek-and-roman-philosophy'>Ancient Greek and Roman Philosophy</a></li>
+<li><a href='/browse/medieval-and-renaissance-philosophy'>Medieval and Renaissance Philosophy</a></li>
+<li><a href='/browse/17th18th-century-philosophy'>17th/18th Century Philosophy</a></li>
+<li><a href='/browse/19th-century-philosophy'>19th Century Philosophy</a></li>
+<li><a href='/browse/20th-century-philosophy'>20th Century Philosophy</a></li>
+<li><a href='/browse/history-of-western-philosophy-misc'>History of Western Philosophy, Misc</a></li>
+</ul>
+<li class=' dropdown-submenu' id='nav-58'><a href='#nav-58' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Philosophical Traditions</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/philosophical-traditions'>Philosophical Traditions</a></li><li><a href='/browse/africanafricana-philosophy'>African/Africana Philosophy</a></li>
+<li><a href='/browse/asian-philosophy'>Asian Philosophy</a></li>
+<li><a href='/browse/continental-philosophy'>Continental Philosophy</a></li>
+<li><a href='/browse/european-philosophy'>European Philosophy</a></li>
+<li><a href='/browse/philosophy-of-the-americas'>Philosophy of the Americas</a></li>
+<li><a href='/browse/philosophical-traditions-miscellaneous'>Philosophical Traditions, Miscellaneous</a></li>
+</ul>
+<li class=' dropdown-submenu' id='nav-4'><a href='#nav-4' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Philosophy, Misc</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/philosophy-misc'>Philosophy, Misc</a></li><li><a href='/browse/philosophy-introductions-and-anthologies'>Philosophy, Introductions and Anthologies</a></li>
+<li><a href='/browse/philosophy-general-works'>Philosophy, General Works</a></li>
+<li><a href='/browse/teaching-philosophy'>Teaching Philosophy</a></li>
+<li><a href='/browse/philosophy-miscellaneous'>Philosophy, Miscellaneous</a></li>
+</ul>
+<li class=' dropdown-submenu' id='nav-70'><a href='#nav-70' class='dropdown-toggle submenu-toggle' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Other Academic Areas</a>
+<ul class="dropdown-menu">
+<li><a class='dir' href='/browse/other-academic-areas'>Other Academic Areas</a></li><li><a href='/browse/natural-sciences'>Natural Sciences</a></li>
+<li><a href='/browse/social-sciences'>Social Sciences</a></li>
+<li><a href='/browse/cognitive-sciences'>Cognitive Sciences</a></li>
+<li><a href='/browse/formal-sciences'>Formal Sciences</a></li>
+<li><a href='/browse/arts-and-humanities'>Arts and Humanities</a></li>
+<li><a href='/browse/professional-areas'>Professional Areas</a></li>
+<li><a href='/browse/other-academic-areas-misc'>Other Academic Areas, Misc</a></li>
+</ul>
+<li>
+</li>
+
+
+        </ul>
+    </li>
+    <li><a href="/journals">Journals</a></li>
+
+    <li class="dropdown with-submenu hidden-xs" id="nav-profile">
+    </li>
+    <li class="dropdown with-submenu" id="nav-submit">
+        <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Submit material</a>
+        <ul class="dropdown-menu">
+            <li><a href="/edit">Submit a book or article</a></li>
+            <li><a href="/utils/batch_import.pl">Upload a bibliography</a></li>
+            <li><a href="/pages/list.html">Personal page tracking</a></li>
+            <li><a href="/archives/list.html">Archives we track</a></li>
+            <li><a href="/help/feeds.html">Information for publishers</a></li>
+        </ul>
+    </li>
+    <li class='dropdown with-submenu' id="nav-help">
+        <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">More</a>
+        <ul class="dropdown-menu pull-right">
+            <li><a href="/help/whatyoucando.html">Introduction</a></li>
+<li><a href="/help/submit.html">Submitting to PhilPapers</a></li>
+<li><a href="/help/faq.html">Frequently Asked Questions</a></li>
+<li><a href="/subscriptions/">Subscriptions</a></li>
+<li><a href="/help/editors.html">Editor's Guide</a></li>
+<li><a href="/help/categorization.html">The Categorization Project</a></li>
+<li><a href="/help/feeds.html">For Publishers</a></li>
+<li><a href="/help/archive_admins.html">For Archive Admins</a></li>
+<li><a href="/help/contact.html">Contact us</a></li>
+<li><a href="/surveys/">PhilPapers Surveys</a></li>
+<li><a href="/help/api/">API</a></li>
+<li><a href="/utils/bargains.pl">Bargain Finder</a></li>
+<li><a href="/help/about.html">About PhilPapers</a></li>
+
+        </ul>
+    </li>
+</ul>
+
+                </div>
+
+                <div class="hidden-xxs hidden-xs hidden-sm">
+                    <form class="navbar-form-alt" onsubmit="if ($j(this).find('input').val().length < 3) { alert('You must specify a search query of three or more characters')} else {window.location='/s/'+encodeURIComponent($j(this).find('input').val());} return false;" method=GET action="/autosense.pl" onSubmit="">
+
+<div class="input-group topSearch-container">
+
+<input id="topSearch" autocomplete='off' class="topSearch form-control input-lg" type="text" name="searchStr" aria-label="Search PhilPapers" style="color:black" onfocus="if (this.value == 'search for..') {this.value = '';this.style.color='black'}" value="" placeholder="Search PhilPapers">
+
+<span class="input-group-btn search-help">
+
+    <div class='dropdown topSearch-dropdown'>
+        <a href='#' class="topSearch-dropdown-btn dropdown-toggle" role="button" aria-label="Search help options" title="Search help options" aria-haspopup="true" aria-expanded="true" data-toggle="dropdown"><i class="fa fa-sort-desc dropdown-toggle" aria-hidden="true"></i>
+        </a> 
+
+        <ul class="dropdown-menu dropdown-menu-right">
+            <li><a href="/help/search.html">Syntax</a></li>
+            <li><a href="/advanced.html">Advanced Search</a></li>
+        </ul>
+    </div>
+</span>
+
+</div>
+
+</form>
+
+                </div>
+            </div>
+
+            <div class="hidden-md hidden-lg">
+                <div id="profile-dropdown" class='navbar-collapse collapse'>
+                <div class="navbar-form navbar-right btn-group">
+                    <ul class="navbar-nav nav">
+<li><a href="/inoff.html">Sign in</a></li>
+<li><a href="/users/new.html">Create an account</a></li></li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+<script type='text/javascript'>
+    $j(document).ready(ppTypeahead.initialize(".topSearch"));
+</script>
+
+<div id="contentContainer" role="main" tabindex="-1" class=" container panel panel-body panel-default">
+
+
+
+
+
+
+
+<div class='gh'>
+<h2>Sorry, the document you requested could not be found</h2>
+</div>
+<br><h3>PhilPapers categories</h3>        <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/metaphysics-and-epistemology'>Metaphysics and Epistemology</a><span class='hint'> (<b class='hint'>459,782</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/epistemology'>Epistemology</a><span class='hint'> (<b class='hint'>60,525</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/metaphilosophy'>Metaphilosophy</a><span class='hint'> (<b class='hint'>13,866</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/metaphysics'>Metaphysics</a><span class='hint'> (<b class='hint'>69,025</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-action'>Philosophy of Action</a><span class='hint'> (<b class='hint'>36,473</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-language'>Philosophy of Language</a><span class='hint'> (<b class='hint'>65,406</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-mind'>Philosophy of Mind</a><span class='hint'> (<b class='hint'>117,244</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-religion'>Philosophy of Religion</a><span class='hint'> (<b class='hint'>86,363</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/me-misc'>M&E, Misc</a><span class='hint'> (<b class='hint'>406</b>)</span>
+    </div>
+</div></div>
+    <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/value-theory'>Value Theory</a><span class='hint'> (<b class='hint'>645,847</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/aesthetics'>Aesthetics</a><span class='hint'> (<b class='hint'>72,932</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/applied-ethics'>Applied Ethics</a><span class='hint'> (<b class='hint'>180,570</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/meta-ethics'>Meta-Ethics</a><span class='hint'> (<b class='hint'>22,376</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/normative-ethics'>Normative Ethics</a><span class='hint'> (<b class='hint'>51,068</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-gender-race-and-sexuality'>Philosophy of Gender, Race, and Sexuality</a><span class='hint'> (<b class='hint'>38,807</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-law'>Philosophy of Law</a><span class='hint'> (<b class='hint'>28,391</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/social-and-political-philosophy'>Social and Political Philosophy</a><span class='hint'> (<b class='hint'>168,710</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/value-theory-miscellaneous'>Value Theory, Miscellaneous</a><span class='hint'> (<b class='hint'>56,694</b>)</span>
+    </div>
+</div></div>
+    <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/science-logic-and-mathematics'>Science, Logic, and Mathematics</a><span class='hint'> (<b class='hint'>474,540</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/logic-and-philosophy-of-logic'>Logic and Philosophy of Logic</a><span class='hint'> (<b class='hint'>68,758</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-biology'>Philosophy of Biology</a><span class='hint'> (<b class='hint'>40,771</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-cognitive-science'>Philosophy of Cognitive Science</a><span class='hint'> (<b class='hint'>117,811</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-computing-and-information'>Philosophy of Computing and Information</a><span class='hint'> (<b class='hint'>10,395</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-mathematics'>Philosophy of Mathematics</a><span class='hint'> (<b class='hint'>26,721</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-physical-science'>Philosophy of Physical Science</a><span class='hint'> (<b class='hint'>42,196</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-social-science'>Philosophy of Social Science</a><span class='hint'> (<b class='hint'>61,527</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-probability'>Philosophy of Probability</a><span class='hint'> (<b class='hint'>10,580</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/general-philosophy-of-science'>General Philosophy of Science</a><span class='hint'> (<b class='hint'>54,546</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-science-misc'>Philosophy of Science, Misc</a><span class='hint'> (<b class='hint'>14,274</b>)</span>
+    </div>
+</div></div>
+    <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/history-of-western-philosophy'>History of Western Philosophy</a><span class='hint'> (<b class='hint'>367,916</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/ancient-greek-and-roman-philosophy'>Ancient Greek and Roman Philosophy</a><span class='hint'> (<b class='hint'>87,913</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/medieval-and-renaissance-philosophy'>Medieval and Renaissance Philosophy</a><span class='hint'> (<b class='hint'>32,512</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/17th18th-century-philosophy'>17th/18th Century Philosophy</a><span class='hint'> (<b class='hint'>111,820</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/19th-century-philosophy'>19th Century Philosophy</a><span class='hint'> (<b class='hint'>56,079</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/20th-century-philosophy'>20th Century Philosophy</a><span class='hint'> (<b class='hint'>61,295</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/history-of-western-philosophy-misc'>History of Western Philosophy, Misc</a><span class='hint'> (<b class='hint'>1,658</b>)</span>
+    </div>
+</div></div>
+    <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/philosophical-traditions'>Philosophical Traditions</a><span class='hint'> (<b class='hint'>256,446</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/africanafricana-philosophy'>African/Africana Philosophy</a><span class='hint'> (<b class='hint'>5,243</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/asian-philosophy'>Asian Philosophy</a><span class='hint'> (<b class='hint'>46,659</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/continental-philosophy'>Continental Philosophy</a><span class='hint'> (<b class='hint'>127,809</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/european-philosophy'>European Philosophy</a><span class='hint'> (<b class='hint'>57,246</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-of-the-americas'>Philosophy of the Americas</a><span class='hint'> (<b class='hint'>10,470</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophical-traditions-miscellaneous'>Philosophical Traditions, Miscellaneous</a><span class='hint'> (<b class='hint'>5,874</b>)</span>
+    </div>
+</div></div>
+    <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/philosophy-misc'>Philosophy, Misc</a><span class='hint'> (<b class='hint'>23,060</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-introductions-and-anthologies'>Philosophy, Introductions and Anthologies</a><span class='hint'> (<b class='hint'>757</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-general-works'>Philosophy, General Works</a><span class='hint'> (<b class='hint'>8,627</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/teaching-philosophy'>Teaching Philosophy</a><span class='hint'> (<b class='hint'>2,393</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/philosophy-miscellaneous'>Philosophy, Miscellaneous</a><span class='hint'> (<b class='hint'>3,239</b>)</span>
+    </div>
+</div></div>
+    <div class="cat cat2">
+    
+    <a rel='section' class='tocCatName catName3' href='/browse/other-academic-areas'>Other Academic Areas</a><span class='hint'> (<b class='hint'>110,388</b>)</span>
+    <div class="catContent">    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/natural-sciences'>Natural Sciences</a><span class='hint'> (<b class='hint'>8,341</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/social-sciences'>Social Sciences</a><span class='hint'> (<b class='hint'>19,487</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/cognitive-sciences'>Cognitive Sciences</a><span class='hint'> (<b class='hint'>32,075</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/formal-sciences'>Formal Sciences</a><span class='hint'> (<b class='hint'>2,243</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/arts-and-humanities'>Arts and Humanities</a><span class='hint'> (<b class='hint'>35,707</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/professional-areas'>Professional Areas</a><span class='hint'> (<b class='hint'>6,039</b>)</span>
+    </div>
+    <div class="cat cat3">
+    
+    <a rel='section' class='tocCatName catName4' href='/browse/other-academic-areas-misc'>Other Academic Areas, Misc</a><span class='hint'> (<b class='hint'>1,399</b>)</span>
+    </div>
+</div></div>
