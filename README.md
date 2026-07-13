@@ -27,9 +27,25 @@ computer-consciousness-study/
 4. What is the relationship between information and consciousness?
 5. What are the ethical implications of creating conscious machines?
 
+## Runnable implementations
+
+The study is paired with working code that operationalizes the theories:
+
+- **`cognitive_agent/`** — a brain-inspired cognitive architecture (Global
+  Workspace Theory + attention + memory + metacognition) in Elixir, with an
+  LLM-enhanced variant. A reactive *agent*.
+- **`organism/`** — an autonomous *organism*: the same GWT ideas given a
+  metabolism and a heartbeat, living in a gridworld where it must forage or die.
+  It doubles as a falsifiable experiment — *does Global Workspace ignition
+  causally improve survival?* Answer (100 seeds): yes in worlds that require
+  integration, and exactly tied when they don't. See
+  [`organism/REPLICATION.md`](organism/REPLICATION.md) and the design in
+  [`docs/plans/`](docs/plans/).
+
 ## Getting Started
 
-Start with `01-fundamentals/` for core definitions, then explore areas of interest. Each folder contains a README with key concepts and a curated reading list.
+Start with `01-fundamentals/` for core definitions, then explore areas of interest. Each folder contains a README with key concepts and a curated reading list. For the artificial-life/autonomy angle behind `organism/`, see
+[`resources/artificial-life-reading-list.md`](resources/artificial-life-reading-list.md).
 
 ## Contributing
 
