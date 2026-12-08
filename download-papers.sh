@@ -122,6 +122,22 @@ echo "25. Baars (2002) - The Conscious Access Hypothesis"
 curl -L -o "$PAPERS_DIR/open-access/baars2002consciousaccess.pdf" \
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932659/pdf/nihms554884.pdf" 2>/dev/null && echo "   ✓ Downloaded" || echo "   ✗ Failed"
 
+# Artificial Life & Autonomy (for the "code organism" study track)
+# See resources/artificial-life-reading-list.md for the full annotated list.
+
+echo ""
+echo "26. Friston (2010) - The free-energy principle: a unified brain theory?"
+curl -L -o "$PAPERS_DIR/open-access/friston2010freeenergy.pdf" \
+  "https://www.fil.ion.ucl.ac.uk/~karl/The%20free-energy%20principle%20A%20unified%20brain%20theory.pdf" 2>/dev/null && echo "   ✓ Downloaded" || echo "   ✗ Failed"
+
+echo "27. Bedau et al. (2000) - Open Problems in Artificial Life"
+curl -L -o "$PAPERS_DIR/open-access/bedau2000alife.pdf" \
+  "https://direct.mit.edu/artl/article-pdf/6/4/363/1661200/106454600300103683.pdf" 2>/dev/null && echo "   ✓ Downloaded" || echo "   ✗ Failed"
+
+echo "28. Barandiaran, Di Paolo & Rohde (2009) - Defining Agency"
+curl -L -o "$PAPERS_DIR/open-access/barandiaran2009agency.pdf" \
+  "https://barandiaran.net/textos/pdf/Barandiaran_DiPaolo_Rohde_2009_Defining_Agency.pdf" 2>/dev/null && echo "   ✓ Downloaded" || echo "   ✗ Failed"
+
 # Summary
 
 echo ""
