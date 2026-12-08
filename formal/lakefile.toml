@@ -1,0 +1,10 @@
+name = "organism_formal"
+version = "0.1.0"
+defaultTargets = ["OrganismFormal", "organism-oracle"]
+
+[[lean_lib]]
+name = "OrganismFormal"
+
+[[lean_exe]]
+name = "organism-oracle"
+root = "Main"

@@ -8,9 +8,9 @@
 
 ## Abstract
 
-We present CogAgent, a novel cognitive architecture that integrates theories of consciousness from neuroscience and philosophy of mind with modern Large Language Models (LLMs). Our system implements a functional cognitive architecture based on Global Workspace Theory (Baars, 1988), incorporating attention mechanisms (Posner, 1980), working memory (Baddeley, 1992), episodic memory (Tulving, 1972), and metacognition (Flavell, 1979). By integrating LLMs for natural language understanding, semantic memory retrieval via embeddings, and metacognitive reflection, CogAgent demonstrates how classical theories of consciousness can be operationalized in a computational system. We describe the architecture, implementation in Elixir using the BEAM virtual machine, and present preliminary observations on the system's behavior. This work contributes to the growing field of neuro-symbolic AI by providing a principled approach to building cognitive agents grounded in consciousness research.
+We present CogAgent, a cognitive architecture that integrates theories of consciousness from neuroscience and philosophy of mind with modern Large Language Models (LLMs), alongside an autonomous companion (*organism*) and a machine-checked Lean 4 verification suite. Our system implements a functional cognitive architecture based on Global Workspace Theory (Baars, 1988), incorporating attention mechanisms (Posner, 1980), working memory (Baddeley, 1992), episodic memory (Tulving, 1972), and metacognition (Flavell, 1979). By integrating LLMs for natural language understanding, semantic memory retrieval via embeddings, and metacognitive reflection, CogAgent demonstrates how classical theories of consciousness can be operationalized in a computational system. We describe the architecture, implementation in Elixir using the BEAM virtual machine, controlled ignition-ablation experiments in an autonomous survival environment, and machine-checked formal proofs in Lean 4 covering Global Workspace safety, non-interference, Integrated Information Theory (IIT) recurrence necessity, and the separation between empirical coupling proxies (`Φ*`) and exact integrated information (`Φ`). This work contributes to neuro-symbolic AI and computational consciousness research by uniting prescriptive architecture, empirical ablation, and formal verification.
 
-**Keywords:** Cognitive Architecture, Consciousness, Global Workspace Theory, Large Language Models, Attention Mechanisms, Metacognition
+**Keywords:** Cognitive Architecture, Consciousness, Global Workspace Theory, Integrated Information Theory, Large Language Models, Attention Mechanisms, Metacognition, Formal Verification, Lean 4
 
 ---
 
@@ -30,9 +30,10 @@ In this paper, we present CogAgent, a cognitive architecture that bridges classi
 1. A principled cognitive architecture based on Global Workspace Theory (Baars, 1988) implemented as concurrent processes
 2. Integration of LLMs for perception analysis, reasoning, and semantic memory
 3. An implementation in Elixir leveraging the BEAM virtual machine's concurrency model
-4. A framework for studying computational approaches to consciousness
+4. An autonomous survival companion (`organism/`) testing whether Global Workspace ignition causally improves survival via controlled ablation, positioned against emergent workspaces in frontier LLMs (Anthropic, 2026)
+5. A machine-checked Lean 4 formalization (`formal/`) differentially cross-checked tick-by-tick against the Elixir runtime, proving GWT safety/non-interference invariants, IIT's feedforward `Φ = 0` theorem, and the formal separation between `Φ*` and `Φ`
 
-The remainder of this paper is organized as follows: Section 2 reviews related work in cognitive architectures and consciousness theories. Section 3 describes the system architecture. Section 4 details the implementation. Section 5 discusses preliminary observations and evaluation. Section 6 concludes with future directions.
+The remainder of this paper is organized as follows: Section 2 reviews related work in cognitive architectures, consciousness theories, and emergent workspaces in LLMs. Section 3 describes the system architecture. Section 4 details the implementation. Section 5 presents observations, limitations, and Lean 4 formal verification with differential cross-checking. Section 6 discusses theoretical, empirical, and formal implications. Section 7 concludes with future directions.
 
 ---
 
@@ -78,6 +79,14 @@ Large Language Models have shown emergent capabilities that some argue resemble 
 - Their "attention" mechanism is fundamentally different from biological attention (Bahdanau et al., 2014)
 
 Recent work has explored augmenting LLMs with external memory (Lewis et al., 2020), tool use (Schick et al., 2023), and planning capabilities (Yao et al., 2023). Our work contributes to this direction by providing a principled cognitive architecture for LLM integration.
+
+### 2.4 Emergent Global Workspaces in Large Language Models
+
+The architectures above, including our own, are **prescriptive**: they impose a global workspace by design. A complementary and recent line of work is **descriptive**—it asks whether a workspace *emerges* inside models that were never built to have one. Anthropic's *Verbalizable Representations Form a Global Workspace in Language Models* (Anthropic, 2026) reports that a large language model (Claude) contains a small, causally privileged subspace of its activations—informally, the "J-space"—that displays the functional signatures Global Workspace Theory ascribes to conscious access. The subspace is identified with a *Jacobian lens*, which corrects for representational change across layers and projects internal signals onto vocabulary, exposing concepts the model is processing but not emitting (for example, `ERROR` while reading buggy code, or `injection` under a prompt-injection attack).
+
+Three properties are reported that parallel GWT directly (Baars, 2002; Dehaene et al., 2011): the contents of the subspace are **reportable** (when the model is asked what it is attending to, it names J-space contents, whereas other representations are markedly less reportable); the subspace is **limited in capacity** (on the order of a few percent of activation variance); and its contents **integrate downstream and causally steer behavior** (perturbing a concept within the subspace changes the model's output far more often than perturbing comparable directions outside it). Crucially, the authors frame the result in terms of *access* consciousness and explicitly decline any claim about *phenomenal* consciousness—the same distinction (Block, 1995; Chalmers, 1995) that bounds our own claims (§5.3).
+
+The evidence has acknowledged limits that temper the interpretation: the experiments are confined to a single model family, the emergent "broadcast" occurs within one forward pass and thus lacks the *recurrence* emphasized by Global Neuronal Workspace accounts (Dehaene et al., 2011) and by IIT (Tononi & Koch, 2015), and there is no direct evidence of the competing *encapsulated specialist modules* that GWT posits. These caveats are informative for us: they name exactly the structural commitments a prescriptive architecture can supply on purpose.
 
 ---
 
@@ -308,6 +317,28 @@ We acknowledge several limitations:
 3. **LLM dependence**: The system relies on external LLM for "thinking"
 4. **Evaluation challenges**: Quantifying consciousness remains an open problem
 
+### 5.4 Formal Verification and Differential Cross-Checking
+
+Empirical ablation studies (§6.4) establish what happens across sampled worlds and random seeds, but they cannot establish *universal* architectural invariants—nor can they distinguish an accidental property of a benchmark distribution from a structural consequence of a theory. To bridge empirical simulation and theoretical guarantee, we paired our Elixir runtime (`organism/`) with a machine-checked formalization in the Lean 4 proof assistant (`formal/`, zero external axioms beyond Lean's core logic; de Moura & Ullrich, 2021).
+
+#### Methodology: Exact Formal Core and Differential Oracle
+
+Because `Organism.Mind.step/2` is implemented as a pure, deterministic state-transition function, its core cognitive and metabolic mechanisms (`World.step`, `Workspace.broadcast`, `WorkingMemory.update`, `Motor.decide`, and `Metabolism`) admit a direct exact-arithmetic mirror in Lean 4 (`OrganismFormal/Model.lean`), representing continuous saliences and energies as scaled integers to eliminate floating-point ambiguity.
+
+To ensure that proved theorems apply to the executable Elixir system rather than an idealized model that silently drifted from the code, we compile the Lean specification into a native binary (`organism-oracle`) and run automated **differential verification** inside Elixir's `ExUnit` test suite (`organism/test/organism/formal_crosscheck_test.exs`). Across `:sparse`, `:mixed`, and `:hazardous` worlds under both `:enabled` and `:disabled` conditions (>1,000 live simulation ticks), Elixir and the compiled Lean oracle agree **100% tick-by-tick** on ignition state, conscious ensemble size, working-memory hazard buffer, and motor action. Notably, differential testing proved its practical value immediately: on the first cross-check run, tick #508 (`:mixed`, seed 1) exposed a tie-ordering discrepancy (`<` vs. `≤`) in our Lean re-implementation of `Enum.sort_by` stability inside `Motor.flee`, which was corrected and re-verified.
+
+#### Machine-Checked Theorems
+
+Table 1 summarizes the theorem families proved without `sorry` in `OrganismFormal/Proofs.lean` and `OrganismFormal/IIT.lean` (17/17 Lean build targets passing; 40/40 Elixir tests passing).
+
+| Domain | Theorem(s) | Formal Guarantee | Relevance to Study |
+| :--- | :--- | :--- | :--- |
+| **GWT Safety & Ablation** | `decide_never_steps_into_avoid`, `decide_rests_when_all_neighbors_avoided`, `ablated_steps_into_known_hazard_while_intact_avoids` | Intact `Motor.decide` never moves onto any conscious or remembered hazard cell (resting if surrounded). Under `:disabled`, an explicit witness steps directly into a sensed adjacent hazard. | Mechanistically explains why intact organisms average ~0 hazard collisions while ablated organisms take repeated damage. |
+| **Ablation Control Boundary** | `sparse_control_exact_equivalence`, `hazard_free_divergence_witness` | Gives exact sufficient conditions for `:enabled` and `:disabled` to match, *and* proves via counterexample that "hazard-free" alone is **not** sufficient for a tie. | Sharpens the control interpretation of `sparse` (§6.5). |
+| **Reportability / Causal Cut** | `ablated_noninterference`, `intact_broadcast_is_causal_cut`, `intact_conscious_superset_of_ablated` | Under `:disabled`, non-focal stimuli have zero causal effect on memory or action. Under `:enabled`, `broadcast` is the exact causal bottleneck between perception and downstream systems. | Formalizes access-consciousness / reportability (Baars, 2002; Block, 1995; Anthropic, 2026). |
+| **Metabolic Mortality & Capacity** | `wm_length_le_capacity`, `resolveEnergy_bounds`, `starvation_inevitable` | Working memory never exceeds `wm_capacity`; energy remains in `[0, max_energy]`; any organism with `tick_cost > 0` that never eats dies in at most `⌈energy₀ / tick_cost⌉` ticks. | Formally grounds the organism's mortality ("doing nothing is fatal"). |
+| **IIT Recurrence & `Φ*` Separation** | `feedforward_phi_zero`, `recurrent_necessary_for_phi_pos`, `recurrentCopyLoop2_phi_pos`, `recurrentXorRing3_phi_pos`, `constant_action_independent`, `feedforward_maximal_coupling_zero_phi` | For *all* `n ≥ 2`, any acyclic (feedforward) binary causal system has exact Minimum Information Partition `Φ = 0`; `Φ > 0` requires recurrence. Yet a feedforward copy system (`Φ = 0`) achieves maximal binary `Φ* = 1.0` bit. | Formalizes Tononi's feedforward claim and proves why our empirical `Φ*` proxy is strictly weaker than IIT's `Φ`. |
+
 ---
 
 ## 6. Discussion
@@ -335,6 +366,45 @@ Building systems that model consciousness raises ethical questions. While CogAge
 - Alignment and control
 - Societal impact
 
+### 6.4 Prescriptive and Descriptive Workspaces Converge
+
+The emergence of a workspace-like structure inside a large language model (Anthropic, 2026) and the hand-built workspace of CogAgent are two views of the same hypothesis, and they are validated by the same experimental logic: **intervene on the workspace and measure the downstream consequence.** Anthropic perturb the emergent subspace and observe that the model's output changes; we can disable the broadcast in our architecture and observe that behavior degrades. That symmetry—descriptive discovery versus prescriptive construction—is worth making explicit, because each view supplies what the other lacks. The descriptive result shows the mechanism is not merely a modeling convenience but something that arises under pressure at scale; the prescriptive architecture makes the mechanism transparent, ablatable, and equipped with the recurrence and modular competition that the emergent case cannot yet demonstrate.
+
+To test the mechanism directly rather than by observation alone, we implemented an autonomous companion to CogAgent—an *organism* (`organism/`) that inhabits a deterministic gridworld, carries a metabolism (energy drains each tick and must be replenished by foraging), and senses its own drives interoceptively so that hunger, fear, and boredom compete for the workspace on the same footing as external percepts. The organism reuses CogAgent's global-workspace structure but resolves it as a pure, deterministic function of state, which makes a controlled ablation possible: the *intact* organism broadcasts the conscious ensemble to all subsystems, while the *ablated* organism differs by a single switch—the workspace is disabled, so only the single attentional winner is available downstream and no content accumulates across time.
+
+Across 100 paired seeds per world, holding the body fixed and varying only that switch, ignition proved causally load-bearing for survival—but selectively. In worlds that *require integration* (hazards interposed between the organism and food, so that "I am hungry" and "there is danger there" must be held together), intact organisms outlived ablated ones by a wide margin (median lifespan 178.5 vs. 143 ticks; Wilcoxon signed-rank *z* = −6.16, *p* < 10⁻⁶, effect size *r* ≈ 0.66; mixed profile median 237.5 vs. 148, *z* = −7.02, *p* < 10⁻⁶), and they did so by the predicted mechanism: intact organisms averaged essentially zero hazard collisions while foraging, whereas ablated organisms repeatedly walked into hazards they could not hold in mind. In worlds with *no integration demand* (the `sparse` profile: food present, hazards absent), the two conditions were **exactly tied on every seed** (100/100 ties). This dissociation is the result's most important feature: the workspace confers no generic advantage from simply being more active; it helps precisely when information from separate specialists must be combined. That is the functional claim Global Workspace Theory makes, isolated and measured.
+
+Read together with Anthropic (2026), the picture is coherent across scales and methods. A workspace can be found emerging in a frontier model and built into a small autonomous agent; in both, intervening on it changes behavior in the way GWT predicts; and in neither does the functional result license a claim about subjective experience. Our organism additionally exhibits the recurrence the emergent case lacks—conscious contents accumulate across ticks as a short temporal context—which we offer not as a claim of superiority but as a concrete axis on which prescriptive and descriptive workspaces can be compared and, in future work, aligned.
+
+### 6.5 What Formal Verification Revealed Beyond Simulation
+
+Formalizing the architecture in Lean 4 (§5.4) did more than certify expected invariants; it exposed three conceptual refinements that empirical runs alone would have left implicit.
+
+#### Sharpening the `sparse` Control Claim
+
+In the 100-seed ablation experiment (§6.4; `organism/REPLICATION.md`), the hazard-free `sparse` world produced a 100/100 tie between intact and ablated organisms—supporting the interpretation that the workspace confers no generic benefit when there are no hazards to integrate. However, attempting to prove "no hazards implies equivalence" in Lean 4 revealed a subtle boundary condition.
+
+When energy drops below 40% (`hunger.salience > 0.6`), hunger outcompetes the food percept (`food.salience ≤ 0.6`). If food simultaneously lies within broadcast range (`dist ≤ 11`, where `food.salience ≥ 0.25 = broadcast_threshold`), an **intact** organism integrates the focal hunger drive with the co-broadcast food direction and moves toward food, whereas an **ablated** organism receives only the directionless hunger signal and falls back to blind exploration (`hazard_free_divergence_witness`). Reproducing this exact state in Elixir (`Organism.FormalCrosscheckTest`) confirmed the divergence in the live runtime (`:east` toward food vs. `:north` away from food, with zero hazards present).
+
+Thus, the formal proof refines our claim: **a Global Workspace confers an advantage whenever *any* two distinct specialists must cooperate on the same tick**—not solely hunger-plus-hazard, but also internal drive (`hunger`) plus external spatial percept (`food`) when hunger dominates attention. The 100/100 tie in `sparse` occurred because, under that world's food density, either food won attention directly or remaining food had already fallen below `broadcast_threshold` before hunger took over.
+
+#### Access Consciousness as Non-Interference and Causal Cut
+
+To ground the reportability property highlighted by Anthropic (2026) at the architectural level, we proved two information-flow theorems:
+
+1. **Encapsulation under ablation (`ablated_noninterference`):** Under `:disabled`, arbitrarily mutating all non-winning stimuli leaves the broadcast, working memory, and motor decision strictly unchanged. Non-focal information is causally trapped inside its specialist—unreportable and unusable downstream.
+2. **Workspace as causal cut (`intact_broadcast_is_causal_cut`):** Under `:enabled`, any two sensory states yielding the same `broadcast` induce identical working-memory updates and motor actions. The Global Workspace acts as the exact Markov bottleneck mediating perception and control, providing a prescriptive architectural analogue to the causally privileged J-space reported in language models (Anthropic, 2026).
+
+#### Universal Proof of IIT's Feedforward Theorem and the Exact Gap Between `Φ*` and `Φ`
+
+Both Global Neuronal Workspace accounts (Dehaene et al., 2011) and Integrated Information Theory (Tononi, 2004; Oizumi et al., 2014; Tononi & Koch, 2015) emphasize **recurrence**—the key property missing from single-forward-pass emergent workspaces in transformers (§2.4). To formalize this distinction cleanly, we modeled finite `n`-node discrete binary causal systems (`OrganismFormal/IIT.lean`) and defined `Φ(S)` as the exact Minimum Information Partition (MIP) over all proper directional bipartitions `A ↛ B`, measured by the scaled L1 effect-repertoire discrepancy under uniform noising of `A`.
+
+Three machine-checked results follow:
+
+- **Universal zero-`Φ` for feedforward systems (`feedforward_phi_zero`):** For *every* `n ≥ 2` and *every* strictly feedforward (topologically ordered) system, cutting the outgoing edges of a maximum-rank sink node induces zero discrepancy, forcing `Φ(S) = 0`. Consequently, **`Φ(S) > 0` mathematically requires causal recurrence** (`recurrent_necessary_for_phi_pos`).
+- **Minimal recurrent witnesses:** A 2-node bidirectional feedback loop (`0 ↔ 1`) achieves `Φ = 4 > 0` (`recurrentCopyLoop2_phi_pos`), and a 3-node recurrent XOR ring achieves `Φ = 8 > 0` (`recurrentXorRing3_phi_pos`), whereas a 2-node feedforward copy system (`0 → 1`) has `Φ = 0`.
+- **Formal separation of `Φ*` and `Φ` (`feedforward_maximal_coupling_zero_phi`):** In `Organism.Metrics`, we report a tractable coupling proxy `Φ* = I(focus; action)` rather than full IIT `Φ`. We proved both that `Φ*` collapses to zero when behavior degenerates to a constant action near death (`constant_action_independent`), and—crucially—that our 2-node feedforward copy system (`Φ = 0`) produces a bijective `(focus, action)` trace achieving **maximal binary mutual information (`Φ* = 1.0` bit)** when evaluated directly in Elixir (`Organism.IitCrosscheckTest`). This turns our methodological caveat into a formal theorem: high perception-to-action coupling (`Φ*`) is necessary for responsive control but does **not** certify genuine causal integration (`Φ > 0`).
+
 ---
 
 ## 7. Conclusion and Future Work
@@ -348,14 +418,18 @@ Future work includes:
 3. **Multi-agent systems**: Exploring consciousness in social contexts
 4. **Alternative LLMs**: Testing with different language models
 5. **Neuroscience validation**: Comparing system behavior with neural data
+6. **Natural-language reportability probes**: Extending our formally verified architectural reportability cut (`ablated_noninterference` and `intact_broadcast_is_causal_cut`) to verbal self-report probes in the LLM-backed CogAgent, directly paralleling the J-lens reportability experiments (Anthropic, 2026)
+7. **Recurrence as a controlled variable**: Because emergent transformer workspaces lack recurrence while our organism and IIT proofs identify recurrence as causally load-bearing, systematically varying temporal working-memory depth (`wm_capacity`) and measuring its effect on integration-dependent survival
 
-CogAgent represents a step toward understanding consciousness computationally. While the hard problem remains unsolved, functional architectures like CogAgent provide a framework for exploring the mechanisms of conscious processing.
+CogAgent—together with its autonomous organism companion and Lean 4 verification suite—represents a step toward studying computational theories of consciousness with both empirical falsifiability and mathematical rigor. While the hard problem remains unsolved, pairing prescriptive architectures with ablation and machine-checked proofs clarifies precisely what functional mechanisms can and cannot explain.
 
 ---
 
 ## References
 
 Anderson, J. R. (1993). Rules of the Mind. Lawrence Erlbaum Associates.
+
+Anthropic. (2026). *Verbalizable representations form a global workspace in language models.* Transformer Circuits Thread. https://transformer-circuits.pub/2026/workspace/index.html
 
 Baddeley, A. D. (1992). Working memory. *Science*, 255(5044), 556-559.
 
@@ -364,6 +438,8 @@ Baars, B. J. (1988). *A Cognitive Theory of Consciousness*. Cambridge University
 Baars, B. J. (2002). The conscious access hypothesis: Origins and recent evidence. *Trends in Cognitive Sciences*, 6(1), 47-52.
 
 Bahdanau, D., Cho, K., & Bengio, Y. (2014). Neural machine translation by jointly learning to align and translate. *arXiv preprint arXiv:1409.0473*.
+
+Block, N. (1995). On a confusion about a function of consciousness. *Behavioral and Brain Sciences*, 18(2), 227-247.
 
 Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., ... & Amodei, D. (2020). Language models are few-shot learners. *Advances in Neural Information Processing Systems*, 33, 1877-1901.
 
@@ -374,6 +450,8 @@ Dehaene, S. (2014). *Consciousness and the Brain: Deciphering How the Brain Code
 Dehaene, S., & Naccache, L. (2001). Towards a cognitive neuroscience of consciousness: Basic evidence and a workspace framework. *Cognition*, 79(1-2), 1-37.
 
 Dehaene, S., Changeux, J. P., & Naccache, L. (2011). The global neuronal workspace model of conscious access: From neuronal architectures to clinical applications. In *Characterizing Consciousness: From Cognition to the Clinic?* (pp. 55-84). Springer.
+
+de Moura, L., & Ullrich, S. (2021). The Lean 4 theorem prover and programming language. In A. Platzer & G. Sutcliffe (Eds.), *Automated Deduction – CADE 28* (pp. 625-635). Springer. https://doi.org/10.1007/978-3-030-79876-5_37
 
 Ebbinghaus, H. (1885). *Über das Gedächtnis: Untersuchungen zur experimentellen Psychologie*. Duncker & Humblot.
 
@@ -388,6 +466,8 @@ Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., ... & K
 Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. *Psychological Review*, 63(2), 81-97.
 
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review*, 83(4), 435-450.
+
+Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the phenomenology to the mechanisms of consciousness: Integrated Information Theory 3.0. *PLOS Computational Biology*, 10(5), e1003588. https://doi.org/10.1371/journal.pcbi.1003588
 
 Posner, M. I. (1980). Orienting of attention. *Quarterly Journal of Experimental Psychology*, 32(1), 3-25.
 

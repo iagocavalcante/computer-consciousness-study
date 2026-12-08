@@ -41,6 +41,14 @@ The study is paired with working code that operationalizes the theories:
   integration, and exactly tied when they don't. See
   [`organism/REPLICATION.md`](organism/REPLICATION.md) and the design in
   [`docs/plans/`](docs/plans/).
+- **`formal/`** — a machine-checked **Lean 4** formalization (`sorry`-free) of
+  `organism/`'s GWT core (hazard-avoidance safety, ablation counterexamples,
+  exact control boundary, non-interference/reportability cut, mortality) and
+  Integrated Information Theory (universal feedforward `Φ = 0`, recurrence
+  necessity, and `Φ*` vs. `Φ` separation), differentially cross-checked
+  tick-by-tick against Elixir via `organism-oracle`. See
+  [`formal/README.md`](formal/README.md) and the plain-English study guide in
+  [`docs/notes-lean-elixir-consciousness-guide.md`](docs/notes-lean-elixir-consciousness-guide.md).
 
 ## Getting Started
 

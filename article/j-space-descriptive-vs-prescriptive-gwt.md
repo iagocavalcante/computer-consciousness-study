@@ -1,6 +1,6 @@
 # Draft insert: Descriptive vs. Prescriptive Global Workspaces
 
-**Status:** draft for review, to be merged into `cognitive-agent-llm.md`.
+**Status:** merged into `cognitive-agent-llm.md` (§2.4, §6.4, §7, and References).
 **Purpose:** situate CogAgent (and its autonomous companion, the *organism*)
 against Anthropic's 2026 finding of an emergent global workspace inside Claude,
 and add the comparison as a contribution.
